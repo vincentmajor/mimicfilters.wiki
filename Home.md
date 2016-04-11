@@ -56,6 +56,8 @@ Where,
 - `in_list` is a character vector of inclusion terms to match on
 - `ex_list` is a character vector of exclusion terms to match on
 
+Output is a list of HADM_ID vectors for included, missed and excluded in that order i.e. list(included_HADM_ID,missed_HADM_ID,excluded_HADM_ID)
+
 ### d_past_medical_history_regex_raw_note
 
 A function to take in the raw discharge note in a data.frame subset of the raw NOTE table with CATEGORY == "Discharge". At least the input data.frame must have HADM_ID and TEXT fields. A regex process is used to extract the Past Medical History Section from the raw Discharge note. Unfortunately, instances of 'Prior Medical History' as well as 'HISTORY OF PRESENT ILLNESS' also occur and are included. 
